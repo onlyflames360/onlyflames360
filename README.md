@@ -1,85 +1,37 @@
+<img width="1900" height="660" alt="Jonatan Llamas, Junior Backend Developer" src="banner.png" />
 
-<img width="1536" height="256" alt="Designer (3)" src="https://github.com/user-attachments/assets/26e0fa8e-088a-43c3-956c-b4e2b02f041f" />
+# Jonatan Llamas
 
-# 👨‍💻 OnlyFlames — Full‑Stack Developer
+Desarrollador web enfocado en el desarrollo Backend y en la creación de aplicaciones útiles para usuarios reales.
 
-Desarrollador enfocado en **arquitectura de software**, **aplicaciones nativas** y **experiencias seguras**.  
-Actualmente lidero el desarrollo de **PPOCes**, una solución moderna para la gestión de turnos, diseñada para escalar y adaptarse a equipos reales.
+Actualmente desarrollo proyectos propios mientras continúo ampliando mis conocimientos en Django y Node.js.
 
-Mi objetivo: **crear software sólido, mantenible y orientado a problemas reales**.
+## Tecnologías
 
-***
+**Manejo:** JavaScript · Python · SQL · React · APIs · Git y GitHub
 
-## 🚀 Proyectos Destacados
+**Ampliando:** Django · Node.js
 
-<table>
-<tr>
-<td width="50%">
+## Proyectos
 
-### 📱 PPOCes — Native App (WIP)
+### PPCO
 
-Plataforma diseñada para optimizar la organización de turnos y mejorar la comunicación interna.
+Aplicación para la gestión de turnos de una congregación de aproximadamente 60 personas.
 
-**Tecnologías y enfoque:**
+**Tecnologías:** React, TypeScript y Supabase.
 
-*   **Passkeys:** autenticación sin contraseñas basada en estándares FIDO2.
-*   **Push Notifications:** alertas críticas en tiempo real.
-*   **Arquitectura modular:** escalabilidad, separación de dominios y mantenibilidad.
-*   **MVP:** En desarrollo con enfoque Test‑Driven.
+Proyecto en desarrollo activo, incorporando mejoras de seguridad, mantenimiento y nuevas funcionalidades.
 
-> Objetivo: reducir fricción operativa en equipos con rotaciones frecuentes.
+### TurnoGuide
 
-</td>
-<td width="50%">
+Aplicación para la gestión de rotaciones y asignación de turnos utilizada por un grupo de usuarios.
 
-### 🧪 Laboratorio & Experimentos
+**Tecnologías:** JavaScript y Firebase.
 
-Repositorio de mini‑proyectos y pruebas técnicas donde exploro:
+## Objetivo
 
-*   Patrones de diseño y buenas prácticas.
-*   Automatización y scripting en **Python**.
-*   APIs, integraciones y pruebas de concepto Full‑Stack.
-*   Mejora continua del stack y estándares de calidad.
+Incorporarme a un equipo de desarrollo como programador junior, seguir creciendo profesionalmente y contribuir en la creación de aplicaciones web útiles, mantenibles y seguras.
 
-> Este espacio refleja mi proceso de aprendizaje y mi crecimiento técnico.
+## Contacto
 
-</td>
-</tr>
-</table>
-
-***
-
-## 📊 Estadísticas de GitHub
-
-<p align="left">
-https://github-readme-stats.vercel.app/api?username=onlyflames360&show_icons=true&theme=gotham&hide_border=true
-https://github-readme-stats.vercel.app/api/top-langs/?username=onlyflames360&layout=compact&theme=gotham&hide_border=true
-</p>
-
-***
-
-## 🤝 Colaboración & Contacto
-
-Trabajo con un flujo claro basado en **Git**, **Issues**, **PRs** y documentación viva.  
-Si quieres aportar ideas, colaborar o estás interesado en mi perfil para un proyecto o empresa:
-
-1.  Revisa el Roadmap de PPOCes (próximamente).
-2.  Abre un Issue o contáctame directamente desde GitHub.
-3.  Estoy abierto a oportunidades freelance o posiciones Full‑Stack con impacto real.
-
-***
-
-### 📌 Valor que aporto
-
-*   Enfoque en **calidad**, **escalabilidad** y **experiencia de usuario**.
-*   Capacidad para pasar de la idea al MVP funcional.
-*   Comunicación clara, pensamiento arquitectónico y mejora continua.
-*   Experiencia práctica en **autenticación moderna**, despliegues, APIs y apps nativas.
-
-***
-
-<sub>© 2026 OnlyFlames — Building useful things with fire 🔥</sub>
-
-***
-
-
+llamasjon83@gmail.com
