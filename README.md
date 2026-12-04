@@ -28,6 +28,10 @@ Aplicación para la gestión de rotaciones y asignación de turnos utilizada por
 
 **Tecnologías:** JavaScript y Firebase.
 
+## Formación
+
+Máster Full Stack en ConquerBlocks (en curso).
+
 ## Objetivo
 
 Incorporarme a un equipo de desarrollo como programador junior, seguir creciendo profesionalmente y contribuir en la creación de aplicaciones web útiles, mantenibles y seguras.
